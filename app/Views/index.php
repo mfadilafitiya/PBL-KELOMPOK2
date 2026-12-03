@@ -211,7 +211,7 @@
         </div>
 
         <div class="hero-image" data-aos="fade-left" data-aos-delay="300">
-            <img src="https://smkn1lintaubuo.sch.id/storage/hero-images/lzuz5HYnmKfAbPk53Mm8DZnR7Xuc9P0LGyY3rRrh.jpg" alt="Drone View Placeholder">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwAbW_c010qSUrdNoxCeSX-eX2hLpVAFYSUdWT1UTnY3sBGagSMCPDJl4dPAeWyYa7bYeUSEqOcMlW8eQ1LYNeq5UQqe1WudaAn_aAc-bQ-5tEHJ4_ndWybkVbIhErapFm_dUryqT5Qfg/s1600/1654743539474014-0.png" alt="Drone View Placeholder">
         </div>
     </div>
 
